@@ -3,7 +3,6 @@ Here is a detailed page about the game design.
 
 ## Table of Contents
 
-- [Magic Worlds Game Design Document](#magic-worlds-game-design-document)
   - [Table of Contents](#table-of-contents)
   - [📜Overview](#overview)
     - [🏷️Game Title](#️game-title)
