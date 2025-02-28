@@ -1,4 +1,4 @@
-#**Welcome to the MagicWorlds wiki!**
+# Welcome to the MagicWorlds wiki!
 Here is a detailed page about the game design.
 
 ## Table of Contents
