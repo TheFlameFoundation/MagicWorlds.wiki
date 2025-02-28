@@ -44,9 +44,7 @@ Here is a detailed page about the game design.
     - [📊Player Levels](#player-levels)
     - [🏆Achievements](#achievements)
   - [🚀Roadmap](#roadmap)
-    - [Phase 1 (Q1 2025)](#phase-1-q1-2025)
-    - [Phase 2 (Q2 2025)](#phase-2-q2-2025)
-    - [Phase 3 (Q3 2025)](#phase-3-q3-2025)
+ 
 
 ---
 
